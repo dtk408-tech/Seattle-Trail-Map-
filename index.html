@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6c6b1eb5faae0fd4ab5c476082cfe8f1 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+<title>Seattle Trails – Target ZIPs (Live)</title>
+
+<style>
+  .legend-box {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(255,255,255,0.9);
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    font-size: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 1000;
+  }
+  .legend-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+  .legend-swatch { width: 14px; height: 14px; border-radius: 999px; border: 2px solid #0000; }
+  .swatch-red { background: red; border-color: #b20000; }
+  .swatch-green { background: #00a000; border-radius: 3px; }
+  .swatch-blue { background: #2b6cb0; border-radius: 3px; }
+  .legend-title { font-weight: 600; margin-bottom: 6px; }
+</style>
+
+</head>
+<body>
+
+<div class="legend-box">
+  <div class="legend-title">Map Guide</div>
+  <div class="legend-row"><span class="legend-swatch swatch-red"></span><span>Target ZIP markers (98104, 98125)</span></div>
+  <div class="legend-row"><span class="legend-swatch swatch-green"></span><span>Burke-Gilman Trail</span></div>
+  <div class="legend-row"><span class="legend-swatch swatch-blue"></span><span>Chief Sealth Trail</span></div>
+</div>
+
+    
+    
+            <div class="folium-map" id="map_6c6b1eb5faae0fd4ab5c476082cfe8f1" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6c6b1eb5faae0fd4ab5c476082cfe8f1 = L.map(
+                "map_6c6b1eb5faae0fd4ab5c476082cfe8f1",
+                {
+                    center: [47.6062, -122.3321],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 11,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_07bfb3b80070de28503a84487d793c19 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+            var circle_marker_aacaf983fcd54e2388e2384944fe368a = L.circleMarker(
+                [47.6021, -122.33],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+        var popup_fc877fa423485884c036dc38682fadee = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a80aa3aefc5d1ddac03c405c3436ea16 = $(`<div id="html_a80aa3aefc5d1ddac03c405c3436ea16" style="width: 100.0%; height: 100.0%;">Target Zip: 98104</div>`)[0];
+            popup_fc877fa423485884c036dc38682fadee.setContent(html_a80aa3aefc5d1ddac03c405c3436ea16);
+        
+
+        circle_marker_aacaf983fcd54e2388e2384944fe368a.bindPopup(popup_fc877fa423485884c036dc38682fadee)
+        ;
+
+        
+    
+    
+            var marker_ffe0c34f04c342580061abd5fe5cb44c = L.marker(
+                [47.6021, -122.33],
+                {}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+            var div_icon_b32cd477ce06cc51b162e3f40710070d = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 12pt; color: red;\"\u003e\u003cb\u003e98104\u003c/b\u003e\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_ffe0c34f04c342580061abd5fe5cb44c.setIcon(div_icon_b32cd477ce06cc51b162e3f40710070d);
+        
+    
+            var circle_marker_7632af1c33c50c968c40a7131f245827 = L.circleMarker(
+                [47.717, -122.301],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+        var popup_2def2ec4db3197d596ab880b67b7f7e4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a01e96ef20f944c5f4082bac6cf94b07 = $(`<div id="html_a01e96ef20f944c5f4082bac6cf94b07" style="width: 100.0%; height: 100.0%;">Target Zip: 98125</div>`)[0];
+            popup_2def2ec4db3197d596ab880b67b7f7e4.setContent(html_a01e96ef20f944c5f4082bac6cf94b07);
+        
+
+        circle_marker_7632af1c33c50c968c40a7131f245827.bindPopup(popup_2def2ec4db3197d596ab880b67b7f7e4)
+        ;
+
+        
+    
+    
+            var marker_727e56908d4b640729a2cd8beb87d1e3 = L.marker(
+                [47.717, -122.301],
+                {}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+            var div_icon_07e6e637db400d2535f5b075421480c0 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size: 12pt; color: red;\"\u003e\u003cb\u003e98125\u003c/b\u003e\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_727e56908d4b640729a2cd8beb87d1e3.setIcon(div_icon_07e6e637db400d2535f5b075421480c0);
+        
+    
+            var poly_line_1b39d51c8555474c8706c397ff1eca35 = L.polyline(
+                [[47.654, -122.305], [47.665, -122.3], [47.675, -122.27], [47.705, -122.27], [47.73, -122.3]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+            poly_line_1b39d51c8555474c8706c397ff1eca35.bindTooltip(
+                `<div>
+                     Burke-Gilman Trail
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_80888fda78e005a161afa0c160e55315 = L.polyline(
+                [[47.595, -122.335], [47.61, -122.33], [47.63, -122.325], [47.64, -122.31]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_6c6b1eb5faae0fd4ab5c476082cfe8f1);
+        
+    
+            poly_line_80888fda78e005a161afa0c160e55315.bindTooltip(
+                `<div>
+                     Chief Sealth Trail
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
